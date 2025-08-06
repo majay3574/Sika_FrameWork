@@ -10,7 +10,7 @@
     "test:msedge": "cucumber-js --profile msedge"
   },
   "dependencies": {
-    "@cucumber/cucumber": "^11.2.0",
+    "@cucumber/cucumber": "^11.3.0",
     "@cucumber/messages": "^21.0.0",
     "@faker-js/faker": "^9.8.0",
     "@playwright/test": "^1.30.0",
