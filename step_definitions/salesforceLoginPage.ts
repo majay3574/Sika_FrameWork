@@ -33,7 +33,7 @@ When('user clicks on login button', async function () {
 Then('user should be logged in successfully', async function () {
     const wrapper = getWrapper(this);
     await wrapper.page.waitForLoadState('load');
-    await wrapper.page.waitForTimeout(6000);
+    await wrapper.page.waitForTimeout(10000);
     let pageTitle = await wrapper.page.title()
     expect(pageTitle).equals(`Home | Salesforce`)
     logger.info('User logged in successfully');
